@@ -3,12 +3,13 @@
 [简体中文](README.zh-CN.md)
 
 Standalone tool for reading/writing RIR (Redundancy Information Rows) on GA100 (Ampere) GPUs.
+Only the `CMP 170HX 10G` compute card can use this tool to unlock `disable_sw_override` via RIR writes; all other models are unsupported.
 Read paths are verified working on CMP 170HX. RIR writes land and
 persist across cold boot. Writing `0x00950015` to the RIR region has been
 verified to unlock the `disable_sw_override` fuse bit.
 
 > **⚠ This project was built almost entirely through AI-assisted
-> "vibe coding" — including this README. The code has been validated
+> "vibe coding" — including most of this README. The code has been validated
 > only by the measurements summarized at the bottom of this file.**
 >
 > **This README has been through one round of manual proofreading and
@@ -140,7 +141,7 @@ Bit | Fuse Name               | Abs bit (PRI/RED)
 - Overriding existing fuse bits alone is usually not enough to unlock a
   feature right away; most features also need some driver-side changes
   to work.
-- Some features may be restricted by more than just fuses, so soft fuse
+- ~~Some features may be restricted by more than just fuses, so soft fuse
   overrides plus software tweaks cannot guarantee that every feature
-  gets fully unlocked.
+  gets fully unlocked.~~
 - RIR size measured: 8 rows × 32-bit (16 slots).
