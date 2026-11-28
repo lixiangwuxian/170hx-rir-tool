@@ -1,0 +1,21 @@
+README.md
+  s_842670a482d69c::t_8ec9a00bfd09b3 6,12,144,146
+README.zh-CN.md
+  s_842670a482d69c::t_95a4272f06f616 6,10,13,128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "6e58e40c4c0fd6ef298c6fb709e3b868bc82e400",
+  "prompts": {},
+  "sessions": {
+    "s_842670a482d69c": {
+      "agent_id": {
+        "tool": "claude code",
+        "id": "global-git-hook",
+        "model": "glm-5.2"
+      },
+      "human_author": "lixiangwuxian <lixiangwuxian@lxtend.com>"
+    }
+  }
+}
