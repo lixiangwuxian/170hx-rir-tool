@@ -1,0 +1,16 @@
+README.zh-CN.md
+  h_ee174191e1edc1 6,10,13,128
+README.md
+  h_ee174191e1edc1 6,12,144,146
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6e58e40c4c0fd6ef298c6fb709e3b868bc82e400",
+  "prompts": {},
+  "humans": {
+    "h_ee174191e1edc1": {
+      "author": "lixiangwuxian <lixiangwuxian@lxtend.com>"
+    }
+  }
+}
